@@ -20,7 +20,41 @@ Heathers
 
 Hadestown
 
+Ponyo
+
+EPIC: The Musical
+
+SIX
+
+The Outsiders ♥
+
+Dear Evan Hansen
+
+Phantom of The Opera 
+
+ILLIT ♥
+
+XLOV
+
+Cabaret
+
+Spirited Away
+
+Grave of the Fireflies (😢)
+
+OMORI
+
+Riordanverse
+
+Vocaloid
+
+Project Sekai
+
+TBHK
+
 Ride the Cyclone
 
 South Park ♥
+
+# IF YOU KNOW THIS I LOVE YOU
 
