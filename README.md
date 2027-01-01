@@ -151,7 +151,7 @@ Castle Swimmer
 
 Idiots Don’t Catch Colds
 
-Something’s a Little Unusual Today ~Blue~
+Something’s a Little Unusual Today ~ Blue~
 
 Two Sides of Him (confusing asf at the beginning but we survive)
 
