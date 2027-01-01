@@ -21,6 +21,8 @@ Hamilton ♥
 
 Heathers
 
+Life is Strange
+
 Hadestown
 
 Ponyo
@@ -32,6 +34,8 @@ SIX
 The Outsiders ♥
 
 Dear Evan Hansen
+
+House MD
 
 Phantom of The Opera 
 
