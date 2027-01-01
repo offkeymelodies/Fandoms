@@ -80,7 +80,19 @@ Diário de uma princesa desastrada (exposing my Brazil here)
 
 Hilda
 
-# IF YOU KNOW THIS I LOVE YOU
+The Dragon Prince
+
+The Music Freaks
+
+The Egg Project
+
+Hazeshift
+
+DayX
+
+Not So Silent
+
+# IF YOU KNOW THIS I LOVE YOU (everything here is ♥)
 
 Our Walk Home
 
@@ -94,4 +106,17 @@ Love Melodies
 
 The Hollow
 
-The Dragon Prince
+Second Chance (TCWU)
+
+Te quiero/I love you
+
+Simon Says
+
+Blooming Season
+
+Hermitage
+
+Pages Away
+
+So (not) My Type!
+
