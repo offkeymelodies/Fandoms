@@ -2,7 +2,8 @@
 <img width="1200" height="608" alt="image" src="https://github.com/user-attachments/assets/1cd37f33-cd1e-4e04-b780-cc4b56cd5059" />
 
 Not all of them here. Forever work in progress
-Favs/most int with: ♥
+— Favs/most int with: ♥
+— if I repeated a fandom. no I didn’t
 
 # IF YOU KNOW THIS, PEAK
 
@@ -42,6 +43,8 @@ Twisted Wonderland
 
 Bluelock
 
+Danganropa
+
 Kimi Ni Todoke
 
 Spirited Away
@@ -60,11 +63,11 @@ TBHK
 
 Ride the Cyclone
 
-South Park ♥
-
-Rebound of the Heart
+Rebound of the Heart ♥
 
 DDLC
+
+My Little Pony
 
 Don’t Hug Me, I’m Scared
 
@@ -84,7 +87,7 @@ The Dragon Prince
 
 The Music Freaks
 
-The Egg Project
+The Egg Project ♥
 
 Hazeshift
 
@@ -92,9 +95,75 @@ DayX
 
 Not So Silent
 
+Starving For Attention ♥
+
+Cinderella Boy ♥
+
+Souris 
+
+I Dare You
+
+Not So Shoujo Love Story
+
+Murder Girlband
+
+To The Stars And Back
+
+Loveath (only 3 chapters since 2025 but I have hope)
+
+The Magnus Archives ♥
+
+Bailin and Li Yun
+
+The Royal Tea
+
+Change Your Story
+
+Fence ♥
+
+Jackson’s Diary
+
+School Bus Graveyard 
+
+Luca 
+
+Funtime Phobia
+
+Captain Underpants
+
+Dog Man
+
+Misty Rain
+
+Race You
+
+Castle Swimmer
+
+Idiots Don’t Catch Colds
+
+Something’s a Little Unusual Today ~Blue~
+
+Two Sides of Him (confusing asf at the beginning but we survive)
+
+Homesick
+
+Of Dark Lords and Cabbages
+
+Winplan
+
+It Strikes a Chord (waiting for that damn season)
+
+Soft Love
+
+Pressure 
+
 # IF YOU KNOW THIS I LOVE YOU (everything here is ♥)
 
 Our Walk Home
+
+Faroff
+
+South Park (ik it’s popular shush)
 
 Hiraeth: the show 
 
@@ -119,4 +188,25 @@ Hermitage
 Pages Away
 
 So (not) My Type!
+
+Post Harbor
+
+Candy vs The Lovebugs!
+
+Maho Shonen
+
+Not Your Prince
+
+My Boss Doesn’t Have a Face (I promise it’s peak)
+
+Your Wings and Mine
+
+Bloom and Zoom
+
+Starcore
+
+Muted Strings 
+
+MBNSSB
+
 
